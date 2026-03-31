@@ -1,0 +1,9 @@
+.vs/
+.dotnet/
+.nuget/
+
+**/bin/
+**/obj/
+
+*.user
+*.suo

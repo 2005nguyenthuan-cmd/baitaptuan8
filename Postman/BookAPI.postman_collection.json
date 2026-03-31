@@ -1,0 +1,225 @@
+{
+  "info": {
+    "_postman_id": "6b2334f1-b855-49f3-a707-4de1f83e2f31",
+    "name": "BookAPI Collection",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:9999"
+    },
+    {
+      "key": "bookId",
+      "value": "1"
+    }
+  ],
+  "item": [
+    {
+      "name": "Get Categories",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/categories",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "categories"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Search Books",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/books/search?keyword=code&categoryId=",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "search"
+          ],
+          "query": [
+            {
+              "key": "keyword",
+              "value": "code"
+            },
+            {
+              "key": "categoryId",
+              "value": ""
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Book By Id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/books/{{bookId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "{{bookId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Add Book",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "Lap trinh C# nang cao",
+              "type": "text"
+            },
+            {
+              "key": "author",
+              "value": "Nguyen Van A",
+              "type": "text"
+            },
+            {
+              "key": "price",
+              "value": "150000",
+              "type": "text"
+            },
+            {
+              "key": "publishedYear",
+              "value": "2025",
+              "type": "text"
+            },
+            {
+              "key": "quantity",
+              "value": "20",
+              "type": "text"
+            },
+            {
+              "key": "categoryId",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "value": "Sach duoc them bang Postman.",
+              "type": "text"
+            },
+            {
+              "key": "imageFile",
+              "type": "file",
+              "src": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/books",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Update Book",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "title",
+              "value": "Lap trinh C# da cap nhat",
+              "type": "text"
+            },
+            {
+              "key": "author",
+              "value": "Nguyen Van A",
+              "type": "text"
+            },
+            {
+              "key": "price",
+              "value": "175000",
+              "type": "text"
+            },
+            {
+              "key": "publishedYear",
+              "value": "2026",
+              "type": "text"
+            },
+            {
+              "key": "quantity",
+              "value": "22",
+              "type": "text"
+            },
+            {
+              "key": "categoryId",
+              "value": "1",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "value": "Noi dung sau khi sua sach.",
+              "type": "text"
+            },
+            {
+              "key": "imageFile",
+              "type": "file",
+              "src": ""
+            }
+          ]
+        },
+        "url": {
+          "raw": "{{baseUrl}}/api/books/{{bookId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "{{bookId}}"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Delete Book",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/api/books/{{bookId}}",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "api",
+            "books",
+            "{{bookId}}"
+          ]
+        }
+      }
+    }
+  ]
+}
